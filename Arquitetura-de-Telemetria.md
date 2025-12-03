@@ -4,12 +4,6 @@ Documento visual e técnico com o diagrama da arquitetura recomendada (operacion
 ## Diagrama (visão geral)
 
 ```mermaid
----
-config:
-  look: handDrawn
-  theme: forest
-  layout: elk
----
 flowchart LR
   subgraph devices [Rastreadores / Provedores]
     D1[Traccar]
